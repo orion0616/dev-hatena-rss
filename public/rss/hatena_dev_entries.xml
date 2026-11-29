@@ -6,13 +6,33 @@
     <description>最新のHatena Devブログ記事</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <language>ja</language>
-    <lastBuildDate>Sat, 28 Nov 2026 11:02:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:11:18 +0000</lastBuildDate>
     <item>
-      <title>さくさく作れる毎日を支える、AI 時代の開発環境 — 隔離・コンテキスト・ガードレール・検証の整理</title>
-      <link>https://tech.dentsusoken.com/entry/2026/11/27/133501</link>
-      <guid isPermaLink="true">https://tech.dentsusoken.com/entry/2026/11/27/133501</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/4f427756283f28d10402fb5607721261e1f7c8f7/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fd%2Fdentsusoken%2F20261127%2F20261127132130.png" length="0" type="image/png" />
-      <pubDate>Sat, 28 Nov 2026 11:02:48 +0000</pubDate>
+      <title>ソフトウェアファクトリーと信頼</title>
+      <link>https://tech.every.tv/entry/2026/11/28/090000</link>
+      <guid isPermaLink="true">https://tech.every.tv/entry/2026/11/28/090000</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/bbe0adfbae9c4c7f5eb45951bb1516dca5bdac32/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fi%2Fimakei385%2F20261128%2F20261128074806.jpg" length="0" type="image/jpeg" />
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>生成AIでQA業務はどこまでラクになる？現場エンジニアの試行錯誤と思考</title>
+      <link>https://tech.enigmo.co.jp/entry/2026/11/28/080000</link>
+      <guid isPermaLink="true">https://tech.enigmo.co.jp/entry/2026/11/28/080000</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/a82255704c4b707b7f8d2b80f73d8e1bea449a0c/height=144;version=1;width=224/https%3A%2F%2Fcdn.user.blog.st-hatena.com%2Fdefault_entry_og_image%2F155084323%2F1570154978443398" length="0" type="image/jpeg" />
+      <pubDate>Fri, 27 Nov 2026 23:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title> IoT Core のクォータ使用量を Service Quotas で見てみた。共有の枠はあとどれだけ残っている？</title>
+      <link>https://blog.serverworks.co.jp/iot-core-quota-usage-service-quotas</link>
+      <guid isPermaLink="true">https://blog.serverworks.co.jp/iot-core-quota-usage-service-quotas</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/6bbf9c328e0000ef7da201ebb8bf4a81399a9186/height=144;version=1;width=224/https%3A%2F%2Fcdn.user.blog.st-hatena.com%2Fdefault_entry_og_image%2F155681015%2F1782273580258620" length="0" type="image/jpeg" />
+      <pubDate>Fri, 27 Nov 2026 21:16:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>パールスター感謝祭 YAPC::Tokyo 2026 総合順位発表</title>
+      <link>https://blog.yapcjapan.org/entry/2026/11/28/014109</link>
+      <guid isPermaLink="true">https://blog.yapcjapan.org/entry/2026/11/28/014109</guid>
+      <pubDate>Fri, 27 Nov 2026 16:41:09 +0000</pubDate>
     </item>
     <item>
       <title>マニピュレーションにおけるSim2Realのギャップとは：AIRoA-0をSimで動かしてわかったこと</title>
@@ -189,26 +209,6 @@
       <guid isPermaLink="true">https://toranoana-lab.hatenablog.com/entry/2026/11/27/160000</guid>
       <enclosure url="https://cdn.image.st-hatena.com/image/scale/418b283e3eacaf81bfa1e326d92bfc5589cc3342/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftoranoana-lab%2F20261125%2F20261125183932.jpg" length="0" type="image/jpeg" />
       <pubDate>Fri, 27 Nov 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AWS Emulatorが出たので早速導入した話</title>
-      <link>https://techblog.goinc.jp/entry/2026/11/27/155844</link>
-      <guid isPermaLink="true">https://techblog.goinc.jp/entry/2026/11/27/155844</guid>
-      <pubDate>Fri, 27 Nov 2026 06:58:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Devin Bot に毎朝のパフォーマンス改善を任せてみた</title>
-      <link>https://tech.kickflow.co.jp/entry/2026/11/27/154920</link>
-      <guid isPermaLink="true">https://tech.kickflow.co.jp/entry/2026/11/27/154920</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/645a9f57e27669a127ffbd4cb68709793681307e/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkickflow%2F20261126%2F20261126145913.png" length="0" type="image/png" />
-      <pubDate>Fri, 27 Nov 2026 06:49:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>Figwright（Figma用のOSS MCP）を、公式MCPと比べて使ってみた</title>
-      <link>https://tech.algomatic.jp/entry/2026/11/27/151113</link>
-      <guid isPermaLink="true">https://tech.algomatic.jp/entry/2026/11/27/151113</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/39a71ed4a8eb2f136c577ea207a44ed778ad3154/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fg%2Fgotadano%2F20261126%2F20261126164623.png" length="0" type="image/png" />
-      <pubDate>Fri, 27 Nov 2026 06:11:13 +0000</pubDate>
     </item>
   </channel>
 </rss>

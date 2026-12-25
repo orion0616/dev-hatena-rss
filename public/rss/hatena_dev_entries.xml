@@ -6,205 +6,205 @@
     <description>最新のHatena Devブログ記事</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:36:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:40:01 +0000</lastBuildDate>
     <item>
-      <title>IAMポリシーを図で読める「Policy Visualizer for AWS」を検証してみた</title>
-      <link>https://tech.aby3.co.jp/entry/2026/12/23/233000</link>
-      <guid isPermaLink="true">https://tech.aby3.co.jp/entry/2026/12/23/233000</guid>
-      <pubDate>Wed, 23 Dec 2026 14:30:00 +0000</pubDate>
+      <title>Claude Code のハーネスは、作り込んでも固執しない：自作から公式の Projects に寄せた話</title>
+      <link>https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802</link>
+      <guid isPermaLink="true">https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/6a666d97adea0cf21bf3f013f387b67e49687a6f/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fi%2Fishida_whc%2F20261224%2F20261224213201.png" length="0" type="image/png" />
+      <pubDate>Thu, 24 Dec 2026 14:48:02 +0000</pubDate>
     </item>
     <item>
-      <title>バーコードってなんだろう</title>
-      <link>https://rni-dev.hatenablog.com/entry/2026/12/23/221138</link>
-      <guid isPermaLink="true">https://rni-dev.hatenablog.com/entry/2026/12/23/221138</guid>
-      <pubDate>Wed, 23 Dec 2026 13:11:38 +0000</pubDate>
+      <title>Cloud Runの中にSandbox？AIが書いたコードの実行環境を考える</title>
+      <link>https://digital.lixil.com/tech/entry/2026/12/24/210346</link>
+      <guid isPermaLink="true">https://digital.lixil.com/tech/entry/2026/12/24/210346</guid>
+      <pubDate>Thu, 24 Dec 2026 12:03:46 +0000</pubDate>
     </item>
     <item>
-      <title>Nuxt 5 alpha に上げたら、ビルドは通るのに起動で落ちた。原因と、Nuxt 4 のうちにできること</title>
-      <link>https://design-tech.xtone.co.jp/entry/2026/12/23/190000</link>
-      <guid isPermaLink="true">https://design-tech.xtone.co.jp/entry/2026/12/23/190000</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/1c8dee7e6b54dbe58e35bc4979f76e27e389a6e6/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fk-yoshiki%2F20261222%2F20261222215159.png" length="0" type="image/png" />
-      <pubDate>Wed, 23 Dec 2026 10:00:00 +0000</pubDate>
+      <title>AWS Network Firewallの次世代ファイアウォールポリシー解説</title>
+      <link>https://techblog.beex-inc.com/entry/2026/12/24/195634</link>
+      <guid isPermaLink="true">https://techblog.beex-inc.com/entry/2026/12/24/195634</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/70af0a82ca032a1c3d5659db83694d42e3412253/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fb%2Fbeextech%2F20261224%2F20261224195856.png" length="0" type="image/png" />
+      <pubDate>Thu, 24 Dec 2026 10:56:34 +0000</pubDate>
     </item>
     <item>
-      <title>iOS開発用のビルドのキューイング・シュミレーターの「貸し借り」を行うツール「xq」を作ったのでアプリ開発業務に使ってみた</title>
-      <link>https://tech.yappli.io/entry/2026/12/23/iOS%E9%96%8B%E7%99%BA%E7%94%A8%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E3%81%AE%E3%82%AD%E3%83%A5%E3%83%BC%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%BB%E3%82%B7%E3%83%A5%E3%83%9F%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC</link>
-      <guid isPermaLink="true">https://tech.yappli.io/entry/2026/12/23/iOS%E9%96%8B%E7%99%BA%E7%94%A8%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E3%81%AE%E3%82%AD%E3%83%A5%E3%83%BC%E3%82%A4%E3%83%B3%E3%82%B0%E3%83%BB%E3%82%B7%E3%83%A5%E3%83%9F%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/e9dc4412d234a8752945a19633efbf5f1d79c848/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ff%2Ffreddiyappli%2F20261214%2F20261214174338.png" length="0" type="image/png" />
-      <pubDate>Wed, 23 Dec 2026 09:30:00 +0000</pubDate>
+      <title>iOSアプリでFoundation Modelsを使ってNPC（ミステリーの登場人物）を実現する</title>
+      <link>https://rni-dev.hatenablog.com/entry/2026/12/24/191831</link>
+      <guid isPermaLink="true">https://rni-dev.hatenablog.com/entry/2026/12/24/191831</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/0ad9da4d6d7df5d25b53725bf53c0061cdcc8706/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fr%2Fr-n-i%2F20261224%2F20261224180051.png" length="0" type="image/png" />
+      <pubDate>Thu, 24 Dec 2026 10:18:31 +0000</pubDate>
     </item>
     <item>
-      <title>Kiroの基礎を学ぶために、Skill Builderを使ってみる</title>
-      <link>https://blog.serverworks.co.jp/skillbuilder-courses-for-kiro</link>
-      <guid isPermaLink="true">https://blog.serverworks.co.jp/skillbuilder-courses-for-kiro</guid>
+      <title>DM5</title>
+      <link>https://rizing-pa.hatenablog.com/entry/2026/12/24/191350</link>
+      <guid isPermaLink="true">https://rizing-pa.hatenablog.com/entry/2026/12/24/191350</guid>
+      <pubDate>Thu, 24 Dec 2026 10:13:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>【読書メモ】『INSPIRED 熱狂させる製品を生み出すプロダクトマネジメント』</title>
+      <link>https://proever-tech.hatenablog.com/entry/2026/12/24/190043</link>
+      <guid isPermaLink="true">https://proever-tech.hatenablog.com/entry/2026/12/24/190043</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/c5039c981ee6288ad69353af90c8058841023b45/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FP%2FPROEVER%2F20261214%2F20261214134314.gif" length="0" type="image/jpeg" />
+      <pubDate>Thu, 24 Dec 2026 10:00:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>あなたの秘密鍵の素数、本当に素数ですか？ 〜リーマン予想でRSA鍵を検査してみた〜</title>
+      <link>https://www.m3tech.blog/entry/2026/12/24/183921</link>
+      <guid isPermaLink="true">https://www.m3tech.blog/entry/2026/12/24/183921</guid>
+      <pubDate>Thu, 24 Dec 2026 09:39:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>GitHub ActionsとPower Automateで、エンジニアリングブログの情報をTeamsに自動投稿する方法</title>
+      <link>https://tech.mti.co.jp/entry/ac2026winter/1224</link>
+      <guid isPermaLink="true">https://tech.mti.co.jp/entry/ac2026winter/1224</guid>
+      <pubDate>Thu, 24 Dec 2026 09:29:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>golang.tokyo #45 で「Go のコードに書いたマスタデータを、go/ast で書き換え、reflect で検証する」という発表をしてきました</title>
+      <link>https://engineering.nature.global/entry/2026/12/go-ast-reflect-master-data</link>
+      <guid isPermaLink="true">https://engineering.nature.global/entry/2026/12/go-ast-reflect-master-data</guid>
+      <pubDate>Thu, 24 Dec 2026 09:01:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kaigi on Rails 2026にオーガナイザーとして参加しました</title>
+      <link>https://blog.smartbank.co.jp/entry/2026/12/24/180000</link>
+      <guid isPermaLink="true">https://blog.smartbank.co.jp/entry/2026/12/24/180000</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/114419244dc058b95a69ae4f1faf0cbbb48f0909/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsmartbank%2F20261224%2F20261224175450.png" length="0" type="image/png" />
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>AIのためのCLIを作る/ CLI for AI </title>
+      <link>https://engineering.meetsmore.com/entry/2026/12/24/175628</link>
+      <guid isPermaLink="true">https://engineering.meetsmore.com/entry/2026/12/24/175628</guid>
+      <pubDate>Thu, 24 Dec 2026 08:56:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>E2Eテストを書いて見えた、トレードオフとエンジニアリングのこと</title>
+      <link>https://tech.uzabase.com/entry/2026/12/24/175508</link>
+      <guid isPermaLink="true">https://tech.uzabase.com/entry/2026/12/24/175508</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/9df29f857a375dd3b849128e32c9d550792e3d43/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fr%2Frexao%2F20261222%2F20261222124830.jpg" length="0" type="image/jpeg" />
+      <pubDate>Thu, 24 Dec 2026 08:55:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>AWS Certified AI Business Strategist（ベータ試験）を準備するために、Skill Builderを使ってみる</title>
+      <link>https://blog.serverworks.co.jp/skillbuilder-courses-for-aib-c01</link>
+      <guid isPermaLink="true">https://blog.serverworks.co.jp/skillbuilder-courses-for-aib-c01</guid>
       <enclosure url="https://cdn.image.st-hatena.com/image/scale/6bbf9c328e0000ef7da201ebb8bf4a81399a9186/height=144;version=1;width=224/https%3A%2F%2Fcdn.user.blog.st-hatena.com%2Fdefault_entry_og_image%2F155681015%2F1782273580258620" length="0" type="image/jpeg" />
-      <pubDate>Wed, 23 Dec 2026 09:18:34 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 08:37:25 +0000</pubDate>
     </item>
     <item>
-      <title>ドパ承認AIブラザーズ2026</title>
-      <link>https://techblog.cartaholdings.co.jp/entry/advent-2026-daishoninbros</link>
-      <guid isPermaLink="true">https://techblog.cartaholdings.co.jp/entry/advent-2026-daishoninbros</guid>
-      <pubDate>Wed, 23 Dec 2026 09:17:39 +0000</pubDate>
+      <title>AIがあっても仮説は持ちたい</title>
+      <link>https://digital.lixil.com/tech/entry/2026/12/24/173354</link>
+      <guid isPermaLink="true">https://digital.lixil.com/tech/entry/2026/12/24/173354</guid>
+      <pubDate>Thu, 24 Dec 2026 08:33:54 +0000</pubDate>
     </item>
     <item>
-      <title>身の回りの道具を作りがち！</title>
-      <link>https://techblog.cartaholdings.co.jp/entry/advent-2026-building-my-own-tools</link>
-      <guid isPermaLink="true">https://techblog.cartaholdings.co.jp/entry/advent-2026-building-my-own-tools</guid>
-      <pubDate>Wed, 23 Dec 2026 09:14:03 +0000</pubDate>
+      <title>会社でプロテインを飲む時代に？健康診断の数値改善をめざす福利厚生のニュースを読む</title>
+      <link>https://elqsystems.hatenablog.com/entry/2026/12/24/173025</link>
+      <guid isPermaLink="true">https://elqsystems.hatenablog.com/entry/2026/12/24/173025</guid>
+      <pubDate>Thu, 24 Dec 2026 08:30:25 +0000</pubDate>
     </item>
     <item>
-      <title>freee 技術の日 2026 開催レポート</title>
-      <link>https://developers.freee.co.jp/entry/freee-tech-day-2026</link>
-      <guid isPermaLink="true">https://developers.freee.co.jp/entry/freee-tech-day-2026</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/c8b7cab911c1d6b47cdd8c72d5c1e79e622b3f81/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fn%2Fnaho-yoshida%2F20261223%2F20261223164154.jpg" length="0" type="image/jpeg" />
-      <pubDate>Wed, 23 Dec 2026 09:00:46 +0000</pubDate>
+      <title>2026年の総決算 — VPoEとして入社してからの5か月</title>
+      <link>https://techblog.stadium.fan/entry/engineering-2026</link>
+      <guid isPermaLink="true">https://techblog.stadium.fan/entry/engineering-2026</guid>
+      <pubDate>Thu, 24 Dec 2026 08:26:18 +0000</pubDate>
     </item>
     <item>
-      <title>大玉トラボをポンと乗っけるキーボードつくった。バイコーで。</title>
-      <link>https://techblog.cartaholdings.co.jp/entry/advent-2026-caribou-keyboard</link>
-      <guid isPermaLink="true">https://techblog.cartaholdings.co.jp/entry/advent-2026-caribou-keyboard</guid>
-      <pubDate>Wed, 23 Dec 2026 08:38:41 +0000</pubDate>
+      <title>AWS Security HubとAWS Continuumはどういう関係なのか ― インフラ層とアプリ層から整理する</title>
+      <link>https://blog.serverworks.co.jp/2026/12/24/170136</link>
+      <guid isPermaLink="true">https://blog.serverworks.co.jp/2026/12/24/170136</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/d2d4e94ad3e8c1d420ccbcaa590642bb7290c8be/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fswx-taichi-ikegami%2F20261221%2F20261221185524.jpg" length="0" type="image/jpeg" />
+      <pubDate>Thu, 24 Dec 2026 08:01:36 +0000</pubDate>
     </item>
     <item>
-      <title>座り仕事と立ち仕事、同じ運動支援でいい？「仕事中の動き」から考える職場の健康づくり</title>
-      <link>https://elqsystems.hatenablog.com/entry/2026/12/23/173020</link>
-      <guid isPermaLink="true">https://elqsystems.hatenablog.com/entry/2026/12/23/173020</guid>
-      <pubDate>Wed, 23 Dec 2026 08:30:20 +0000</pubDate>
+      <title>AWS re:Invent 2026 re:Cap LT大会に参加してきました｜ラスベガスで僕が選ばなかったセッションの話</title>
+      <link>https://media.zenet-web.co.jp/entry/2026/12/24/164032</link>
+      <guid isPermaLink="true">https://media.zenet-web.co.jp/entry/2026/12/24/164032</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/646f3ec2fc4e8e0a9e26f3eb5d3d50f896dd6393/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fm%2Fmedia-zenet%2F20261224%2F20261224163937.png" length="0" type="image/png" />
+      <pubDate>Thu, 24 Dec 2026 07:40:32 +0000</pubDate>
     </item>
     <item>
-      <title>本人なのにAIを疑われたので、textlintに判定してもらった</title>
-      <link>https://digital.lixil.com/tech/entry/2026/12/23/171239</link>
-      <guid isPermaLink="true">https://digital.lixil.com/tech/entry/2026/12/23/171239</guid>
-      <pubDate>Wed, 23 Dec 2026 08:12:39 +0000</pubDate>
+      <title>【Google Cloud】 Associate Cloud Engineer 合格体験記 ～ AWS SAA取得者がGCP未経験でGoogle Cloud ACEに受かるまで ～</title>
+      <link>https://techblog.ap-com.co.jp/entry/2026/12/24/163851</link>
+      <guid isPermaLink="true">https://techblog.ap-com.co.jp/entry/2026/12/24/163851</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/0f03fcdaed264b647d11608721a38012dcc6cdf5/height=144;version=1;width=224/https%3A%2F%2Fcdn.user.blog.st-hatena.com%2Fdefault_entry_og_image%2F91061897%2F163480237573261" length="0" type="image/jpeg" />
+      <pubDate>Thu, 24 Dec 2026 07:38:51 +0000</pubDate>
     </item>
     <item>
-      <title>いいプロダクトは、いい対話から。開発と現場をつなぐ文化</title>
-      <link>https://tech-ict.hatenablog.com/entry/good-product-good-dialogue</link>
-      <guid isPermaLink="true">https://tech-ict.hatenablog.com/entry/good-product-good-dialogue</guid>
-      <pubDate>Wed, 23 Dec 2026 08:00:19 +0000</pubDate>
+      <title>SC26に参加・展示しました #1 ～AIエージェントと推論基盤の展示、HPC最新動向～</title>
+      <link>https://blog.fltech.dev/entry/2026/12/23/sc26-aiagent-llm-inference</link>
+      <guid isPermaLink="true">https://blog.fltech.dev/entry/2026/12/23/sc26-aiagent-llm-inference</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/9f1af97a9e12eea1cac93fb5e1d0f5703101c821/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ff%2Ffltech%2F20261224%2F20261224161958.png" length="0" type="image/png" />
+      <pubDate>Thu, 24 Dec 2026 07:19:22 +0000</pubDate>
     </item>
     <item>
-      <title>Kotlin のドメインロジックを形式手法で検証してみた</title>
-      <link>https://tech.asken.inc/entry/20261224</link>
-      <guid isPermaLink="true">https://tech.asken.inc/entry/20261224</guid>
-      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <title>AWS踏み台サーバー3つを試す！</title>
+      <link>https://blogs.networld.co.jp/entry/2026/12/24/160413</link>
+      <guid isPermaLink="true">https://blogs.networld.co.jp/entry/2026/12/24/160413</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/165591400e820867532f73fba4cf60d67c77c502/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fn%2Fnetworld-blog%2F20261224%2F20261224160653.png" length="0" type="image/png" />
+      <pubDate>Thu, 24 Dec 2026 07:04:13 +0000</pubDate>
     </item>
     <item>
-      <title>New Relicのダッシュボード共有を管理者が締められる～Feature Control Managerの新しい2つの設定～</title>
-      <link>https://blog.serverworks.co.jp/newrelic-feature-control-manager-dashboard-export-controls</link>
-      <guid isPermaLink="true">https://blog.serverworks.co.jp/newrelic-feature-control-manager-dashboard-export-controls</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/6bbf9c328e0000ef7da201ebb8bf4a81399a9186/height=144;version=1;width=224/https%3A%2F%2Fcdn.user.blog.st-hatena.com%2Fdefault_entry_og_image%2F155681015%2F1782273580258620" length="0" type="image/jpeg" />
-      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <title>それぞれの“好き”から生まれるつながりと好循環 ピクシブカルチャーインタビュー【後編】</title>
+      <link>https://inside.pixiv.blog/2026/12/24/160000</link>
+      <guid isPermaLink="true">https://inside.pixiv.blog/2026/12/24/160000</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/4097b1f8b175696a6a1e8ae439852be4d48bbd0e/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fd%2Fdevpixiv%2F20261223%2F20261223092233.png" length="0" type="image/png" />
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>新卒1年目がイベント運営を通して気づいた現在地と、フィードバックから広がった視野</title>
-      <link>https://techtekt.persol-career.co.jp/entry/tech/261221_01</link>
-      <guid isPermaLink="true">https://techtekt.persol-career.co.jp/entry/tech/261221_01</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/3e2dd5bce51a7192eabb2aa044566a204b8079b6/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpcads_media%2F20261127%2F20261127224725.png" length="0" type="image/png" />
-      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <title>データサイエンティストが、アートの祭典で考えた「ありたい未来」——Ars Electronica 2026 視察レポート</title>
+      <link>https://blog.brainpad.co.jp/entry/2026/12/24/160000</link>
+      <guid isPermaLink="true">https://blog.brainpad.co.jp/entry/2026/12/24/160000</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/ec189b08c589861a6cbf89a8be7e399f86e845a8/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fb%2Fbrainpad-inc%2F20261222%2F20261222133435.png" length="0" type="image/png" />
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>クラウド食堂でAWS DevOps Agentを初体験！構築から障害調査まで30分のハンズオン</title>
-      <link>https://media.zenet-web.co.jp/entry/2026/12/23/162408</link>
-      <guid isPermaLink="true">https://media.zenet-web.co.jp/entry/2026/12/23/162408</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/48cb068c15103c4a257d8307f00535826ae36a78/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fm%2Fmedia-zenet%2F20261223%2F20261223162205.png" length="0" type="image/png" />
-      <pubDate>Wed, 23 Dec 2026 07:24:08 +0000</pubDate>
+      <title>実行は手放しても、エンジニアリングは手放さない - AI時代のEM像 -</title>
+      <link>https://tech.timee.co.jp/entry/engineering-manager-in-the-ai-era</link>
+      <guid isPermaLink="true">https://tech.timee.co.jp/entry/engineering-manager-in-the-ai-era</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/37c5b2dab7a74eec14d792807af8f87c6694d87f/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftimee_dev%2F20261224%2F20261224154911.png" length="0" type="image/png" />
+      <pubDate>Thu, 24 Dec 2026 06:53:15 +0000</pubDate>
     </item>
     <item>
-      <title>SMCC × VPMK 合同LT会を開催しました</title>
-      <link>https://techblog.vpoint.co.jp/entry/2026/12/23/153111</link>
-      <guid isPermaLink="true">https://techblog.vpoint.co.jp/entry/2026/12/23/153111</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/05768ff3b9070ba8b54227912f8d334b1ec4a257/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fd%2Fdysklock48%2F20261215%2F20261215191943.png" length="0" type="image/png" />
-      <pubDate>Wed, 23 Dec 2026 06:31:11 +0000</pubDate>
+      <title>まいてもらった種が、芽を出しました🌱｜SENでデザイナーがハッピーになってる話</title>
+      <link>https://productblog.sencorp.co.jp/entry/2026/12/24/150442</link>
+      <guid isPermaLink="true">https://productblog.sencorp.co.jp/entry/2026/12/24/150442</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/8b8e2e971efd2df73385ed84a9c01b3cd1f0e413/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fm%2Fmirorirorinrin%2F20261222%2F20261222160827.png" length="0" type="image/png" />
+      <pubDate>Thu, 24 Dec 2026 06:04:42 +0000</pubDate>
     </item>
     <item>
-      <title>【Dell Blog】Dell PowerVault ME52xx登場！ME50xxから何が変わった？</title>
-      <link>https://blogs.networld.co.jp/entry/2026/12/23/152410</link>
-      <guid isPermaLink="true">https://blogs.networld.co.jp/entry/2026/12/23/152410</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/debe85d44e9fdd98cc3842719e1a2b534ae1ffc5/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fn%2Fnetworld-blog%2F20261223%2F20261223152415.png" length="0" type="image/png" />
-      <pubDate>Wed, 23 Dec 2026 06:24:10 +0000</pubDate>
+      <title>Jevを用いたリモートワーク中の親フラ回避ツール</title>
+      <link>https://tech.mobilefactory.jp/entry/2026/12/24/150000</link>
+      <guid isPermaLink="true">https://tech.mobilefactory.jp/entry/2026/12/24/150000</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/f5907689faaa29b6db820816b196ad33992ceb5b/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fm%2Fmobile-factory%2F20261224%2F20261224150004.gif" length="0" type="image/jpeg" />
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Azure上のWindows Server 2025 仮想マシンで日本語化とsysprepによる一般化を両立する</title>
-      <link>https://blog.jbs.co.jp/entry/2026/12/23/150702</link>
-      <guid isPermaLink="true">https://blog.jbs.co.jp/entry/2026/12/23/150702</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/ce9b343dc9bcd2a2ca1e1e54a3eb211c6390438f/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fj%2Fjbs_tfunakoshi%2F20261218%2F20261218114044.png" length="0" type="image/png" />
-      <pubDate>Wed, 23 Dec 2026 06:07:02 +0000</pubDate>
+      <title>企業の正しい代表者情報を提供するために考え抜いた1カ月（インターン成果報告）</title>
+      <link>https://buildersbox.corp-sansan.com/entry/2026/12/24/150000</link>
+      <guid isPermaLink="true">https://buildersbox.corp-sansan.com/entry/2026/12/24/150000</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Dogfoodingで磨く、AIエージェントの改善ループと情報セキュリティへの向き合い方</title>
-      <link>https://tech.layerx.co.jp/entry/dogfooding-shaping-agent</link>
-      <guid isPermaLink="true">https://tech.layerx.co.jp/entry/dogfooding-shaping-agent</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/beff1dbe3175741f25ab157a29c51a6d338baa86/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fy%2Fyoshisa1212%2F20261223%2F20261223112710.png" length="0" type="image/png" />
-      <pubDate>Wed, 23 Dec 2026 06:04:04 +0000</pubDate>
+      <title>フルリモートなのに、ずっと誰かと話している ~ コドモンの開発組織とXPの相性 ~</title>
+      <link>https://tech.codmon.com/entry/2026/12/24/145723</link>
+      <guid isPermaLink="true">https://tech.codmon.com/entry/2026/12/24/145723</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/733c99487856abf8124ba4c603b07a802c4fffb7/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftakaoh717%2F20261214%2F20261214151726.jpg" length="0" type="image/jpeg" />
+      <pubDate>Thu, 24 Dec 2026 05:57:23 +0000</pubDate>
     </item>
     <item>
-      <title>エンジニアがリリース後の数字から、次の問いを見つけるまで</title>
-      <link>https://tech.timee.co.jp/entry/2026/12/23/150000</link>
-      <guid isPermaLink="true">https://tech.timee.co.jp/entry/2026/12/23/150000</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/c3219df39a71402bfc1973589c5aa1f46a4c811e/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftimee_dev%2F20261223%2F20261223115050.png" length="0" type="image/png" />
-      <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+      <title>第13回 JAZUG for Women【Ignite 2026 Recap】で登壇しました！</title>
+      <link>https://aadojo.alterbooth.com/entry/2026/12/24/143457</link>
+      <guid isPermaLink="true">https://aadojo.alterbooth.com/entry/2026/12/24/143457</guid>
+      <pubDate>Thu, 24 Dec 2026 05:34:57 +0000</pubDate>
     </item>
     <item>
-      <title>Thundering Herd に気づいて、あえて対策しなかった話</title>
-      <link>https://tech.mobilefactory.jp/entry/2026/12/23/150000</link>
-      <guid isPermaLink="true">https://tech.mobilefactory.jp/entry/2026/12/23/150000</guid>
-      <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AIによるブラックボックステストで品質は保てるのか？ 業務で使って見えた、人とAIの役割分担</title>
-      <link>https://tech-blog.rakus.co.jp/entry/20261223/ai-blackbox-test</link>
-      <guid isPermaLink="true">https://tech-blog.rakus.co.jp/entry/20261223/ai-blackbox-test</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/5bd11b33df50b3ed4132b7e3fb32a84010906912/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftech-rakus%2F20261221%2F20261221134451.png" length="0" type="image/png" />
-      <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rubyにも入出力に型がつき、非同期I/Oを前提にしたAPIフレームワークがあるといいだろうか</title>
-      <link>https://tech.smarthr.jp/entry/2026/12/23/144000</link>
-      <guid isPermaLink="true">https://tech.smarthr.jp/entry/2026/12/23/144000</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/5570d6baf04528ad352160a68cf3f452e05a3647/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsmarthr%2F20261223%2F20261223144002.png" length="0" type="image/png" />
-      <pubDate>Wed, 23 Dec 2026 05:40:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>新しい体験をつくり、使われる機能へと育てる。Sansan LabsのAIプロダクト開発</title>
-      <link>https://buildersbox.corp-sansan.com/entry/2026/12/23/143000</link>
-      <guid isPermaLink="true">https://buildersbox.corp-sansan.com/entry/2026/12/23/143000</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/47c54d499a9949a84dabe380f4292f4671dfa018/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsansantech%2F20261221%2F20261221104049.jpg" length="0" type="image/jpeg" />
-      <pubDate>Wed, 23 Dec 2026 05:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>YAPC::Tokyo 2026を振り返る —— SmartHRの3人が選ぶ、印象に残ったトークと思い出</title>
-      <link>https://tech.smarthr.jp/entry/2026/12/23/142108</link>
-      <guid isPermaLink="true">https://tech.smarthr.jp/entry/2026/12/23/142108</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/6d086e5335e067e1e6abc248f2debe0b64d17b51/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsmarthr%2F20261223%2F20261223142115.png" length="0" type="image/png" />
-      <pubDate>Wed, 23 Dec 2026 05:21:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>MCP AppsでChatGPTに独自UIを埋め込み、回答ログとユーザー評価を収集した話【後編】</title>
-      <link>https://tech.itandi.co.jp/entry/2026/12/23/140833</link>
-      <guid isPermaLink="true">https://tech.itandi.co.jp/entry/2026/12/23/140833</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/b942b4a7bfb519b689fc51bd9a79c7a1950ffa91/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fa%2Fa_miyanaga%2F20261223%2F20261223140746.png" length="0" type="image/png" />
-      <pubDate>Wed, 23 Dec 2026 05:08:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>モバイルアプリの画面をReact Nativeにしたい、ついでに使い心地を良くしたい / Rebuilding Our Mobile Screens with React Native: Why We Chose Native UX over WebView </title>
-      <link>https://engineering.meetsmore.com/entry/2026/12/23/134651</link>
-      <guid isPermaLink="true">https://engineering.meetsmore.com/entry/2026/12/23/134651</guid>
-      <pubDate>Wed, 23 Dec 2026 04:46:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>iOSアプリでもソフトウェアファクトリーを作りたい</title>
-      <link>https://tech.every.tv/entry/2026/12/23/131552</link>
-      <guid isPermaLink="true">https://tech.every.tv/entry/2026/12/23/131552</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/86d744cd66c3be594a60084100356dfca7ab85d9/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fshintani-y%2F20261222%2F20261222205351.png" length="0" type="image/png" />
-      <pubDate>Wed, 23 Dec 2026 04:15:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>AIによってゼロイチ開発がどう変わったか――インサイトマネジメントの試行錯誤（後編）</title>
-      <link>https://tech-blog.yayoi-kk.co.jp/entry/2026/12/23/130800</link>
-      <guid isPermaLink="true">https://tech-blog.yayoi-kk.co.jp/entry/2026/12/23/130800</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/7cf2b558655f02a714cf375f0bee7e4968ff1319/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkmts-yayoi%2F20261217%2F20261217164531.png" length="0" type="image/png" />
-      <pubDate>Wed, 23 Dec 2026 04:08:00 +0000</pubDate>
+      <title>AIで脆弱性診断をスケールさせる —— XBOW Showcase 登壇レポート</title>
+      <link>https://tech.smarthr.jp/entry/2026/12/24/140247</link>
+      <guid isPermaLink="true">https://tech.smarthr.jp/entry/2026/12/24/140247</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/9b05199ec24cf9cd1afc3d14a2d5f4e527effd70/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsmarthr%2F20261224%2F20261224140248.png" length="0" type="image/png" />
+      <pubDate>Thu, 24 Dec 2026 05:02:47 +0000</pubDate>
     </item>
   </channel>
 </rss>

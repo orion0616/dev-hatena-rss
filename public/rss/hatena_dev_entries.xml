@@ -6,7 +6,48 @@
     <description>最新のHatena Devブログ記事</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:03:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:57:02 +0000</lastBuildDate>
+    <item>
+      <title>Kaigi on Rails 2026 - Solid Queue の fiber モードを MySQL で試して thread モードと比べてみた</title>
+      <link>https://developers.techouse.com/entry/KaigiOnRails-2026-day2-solid-queue-fibers</link>
+      <guid isPermaLink="true">https://developers.techouse.com/entry/KaigiOnRails-2026-day2-solid-queue-fibers</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/4cb9aac6fd1a4802a6eb33b9e2574e55874f68aa/height=144;version=1;width=224/https%3A%2F%2Fres.cloudinary.com%2Fdyjw65doo%2Fimage%2Fupload%2Fv1792454982%2FKaigiOnRails-2026-day2-solid-queue-fibers%2Fogp.png" length="0" type="image/png" />
+      <pubDate>Wed, 30 Dec 2026 09:37:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kaigi on Rails 2026 - 大量データ永続化のボトルネックはどこにあるのか</title>
+      <link>https://developers.techouse.com/entry/KaigiOnRails-2026-60BillionRecordsPersistence</link>
+      <guid isPermaLink="true">https://developers.techouse.com/entry/KaigiOnRails-2026-60BillionRecordsPersistence</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/d9a4e5bead5a323b664c0d95ea7daeecc7e0de71/height=144;version=1;width=224/https%3A%2F%2Fres.cloudinary.com%2Fdyjw65doo%2Fimage%2Fupload%2Fv1792650275%2FKaigiOnRails-2026-60BillionRecordsPersistence%2Fogp.png" length="0" type="image/png" />
+      <pubDate>Wed, 30 Dec 2026 09:37:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kaigi on Rails 2026 - Event is what happens（Day1）</title>
+      <link>https://developers.techouse.com/entry/KaigiOnRails-2026-moro-day1</link>
+      <guid isPermaLink="true">https://developers.techouse.com/entry/KaigiOnRails-2026-moro-day1</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/3fa9af7c504807f0231e3913b32a0eb0c731d223/height=144;version=1;width=224/https%3A%2F%2Fres.cloudinary.com%2Fdyjw65doo%2Fimage%2Fupload%2Fv1792368668%2FKaigiOnRails-2026-moro-day1%2Fogp.png" length="0" type="image/png" />
+      <pubDate>Wed, 30 Dec 2026 09:36:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quarkus 3のアプリケーションをQuarkus 4に移行する</title>
+      <link>https://rheb.hatenablog.com/entry/2026/12/30/130748</link>
+      <guid isPermaLink="true">https://rheb.hatenablog.com/entry/2026/12/30/130748</guid>
+      <pubDate>Wed, 30 Dec 2026 04:07:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>AIエージェントがロボットやカメラを操作するための共通規格「MHS」</title>
+      <link>https://fastlabel.hatenablog.com/entry/20261230/1798588800</link>
+      <guid isPermaLink="true">https://fastlabel.hatenablog.com/entry/20261230/1798588800</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/05015b05a1b74107909a24265bd48654a9d0dd02/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ff%2Ffl-ymd%2F20261228%2F20261228064740.png" length="0" type="image/png" />
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>社内から社外へ｜Japan AWS Jr. Champion として駆け抜けた 2026 年</title>
+      <link>https://media.zenet-web.co.jp/entry/2026/12/30/000000</link>
+      <guid isPermaLink="true">https://media.zenet-web.co.jp/entry/2026/12/30/000000</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/38c6fd00d1efa616ef530eeecddb7f222f4a4909/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fm%2Fmedia-zenet%2F20261224%2F20261224171221.png" length="0" type="image/png" />
+      <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Kiro に API が用意されプロファイルやユーザー管理ができるようになりました</title>
       <link>https://blog.serverworks.co.jp/20261229_kiro-admin</link>
@@ -171,47 +212,6 @@
       <guid isPermaLink="true">https://rheb.hatenablog.com/entry/virt_firststep_part2</guid>
       <enclosure url="https://cdn.image.st-hatena.com/image/scale/e5af444c9b313dfb5d41da0990257479aacba3d0/height=144;version=1;width=224/https%3A%2F%2Fcdn.user.blog.st-hatena.com%2Fdefault_entry_og_image%2F153224581%2F1538622056504212" length="0" type="image/jpeg" />
       <pubDate>Mon, 28 Dec 2026 08:29:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>脆弱性診断AIエージェント「aka」を内製して分かったこと</title>
-      <link>https://product.st.inc/entry/aka-vulnerability-ai-agent</link>
-      <guid isPermaLink="true">https://product.st.inc/entry/aka-vulnerability-ai-agent</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/2fed4f42a9c0350ebae125162c682328c16a76b5/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fstores-tech%2F20261228%2F20261228175346.png" length="0" type="image/png" />
-      <pubDate>Mon, 28 Dec 2026 07:51:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>社内のドキュメントツールをNotionからOutlineへ移行しました</title>
-      <link>https://tech.macloud.jp/entry/2026/12/28/162820</link>
-      <guid isPermaLink="true">https://tech.macloud.jp/entry/2026/12/28/162820</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/23e444beff644c6334b11935a2f395f7a146a297/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkazuhei0108%2F20261228%2F20261228141707.png" length="0" type="image/png" />
-      <pubDate>Mon, 28 Dec 2026 07:28:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>大容量バイナリを Git LFS で Amazon S3 に退避すると、GitLab サーバーの負荷はどう変わるか</title>
-      <link>https://blog.serverworks.co.jp/gitlab-lfs-s3-clone-load</link>
-      <guid isPermaLink="true">https://blog.serverworks.co.jp/gitlab-lfs-s3-clone-load</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/ebe269c912939d66932f4b87b23c5a8a712d1e58/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fswx-satoshi-kaneyasu%2F20261227%2F20261227234144.png" length="0" type="image/png" />
-      <pubDate>Mon, 28 Dec 2026 06:38:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>SmartHRのDevRel活動のこれまでとこれから</title>
-      <link>https://tech.smarthr.jp/entry/2026/12/28/150000</link>
-      <guid isPermaLink="true">https://tech.smarthr.jp/entry/2026/12/28/150000</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/f7760b52ee735675e80972de3ee6bf6818cdc1f6/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsmarthr%2F20261228%2F20261228150002.jpg" length="0" type="image/jpeg" />
-      <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【合格体験記】OCI Architect Associate Certification (2026) を受けてみた</title>
-      <link>https://techblog.ap-com.co.jp/entry/2026/12/28/145916</link>
-      <guid isPermaLink="true">https://techblog.ap-com.co.jp/entry/2026/12/28/145916</guid>
-      <pubDate>Mon, 28 Dec 2026 05:59:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>DevRel立ち上げ文書補遺</title>
-      <link>https://tech.smarthr.jp/entry/2026/12/28/145959</link>
-      <guid isPermaLink="true">https://tech.smarthr.jp/entry/2026/12/28/145959</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/de9439d2c9804891ead273109020f7cf218af7b5/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsmarthr%2F20261228%2F20261228145901.jpg" length="0" type="image/jpeg" />
-      <pubDate>Mon, 28 Dec 2026 05:59:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

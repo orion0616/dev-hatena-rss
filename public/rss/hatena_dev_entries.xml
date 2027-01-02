@@ -6,12 +6,33 @@
     <description>最新のHatena Devブログ記事</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:27:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:43:55 +0000</lastBuildDate>
+    <item>
+      <title>【Backstage】 ちょこっと backstageがNew frontend systemに対応しました。</title>
+      <link>https://techblog.ap-com.co.jp/entry/2027/01/01/065000</link>
+      <guid isPermaLink="true">https://techblog.ap-com.co.jp/entry/2027/01/01/065000</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/94cd30bfd94432d57a10ca6492e273dbd29a8d3c/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Fturtle2005%2F20230303%2F20230303210336.png" length="0" type="image/png" />
+      <pubDate>Thu, 31 Dec 2026 21:50:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026年度 新卒開発研修振り返り</title>
+      <link>https://tech.liberent.co.jp/entry/2027/01/01/000000</link>
+      <guid isPermaLink="true">https://tech.liberent.co.jp/entry/2027/01/01/000000</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/15538f95208f13af31b00f9b79c104565d1e1abf/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FL%2FLiberent-Dev%2F20261224%2F20261224123131.png" length="0" type="image/png" />
+      <pubDate>Thu, 31 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>2026年のはてなスタッフのアウトプットまとめ</title>
       <link>https://developer.hatenastaff.com/entry/2026/12/31/235500</link>
       <guid isPermaLink="true">https://developer.hatenastaff.com/entry/2026/12/31/235500</guid>
       <pubDate>Thu, 31 Dec 2026 14:55:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ゼスト開発組織の2026年の振り返り</title>
+      <link>https://techblog.zest.jp/entry/2026/12/31/183801</link>
+      <guid isPermaLink="true">https://techblog.zest.jp/entry/2026/12/31/183801</guid>
+      <enclosure url="https://cdn.image.st-hatena.com/image/scale/24c3f7cacf6a48ae653b100b211a85b396c3cd20/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fz%2Fzest-tech%2F20261231%2F20261231183244.png" length="0" type="image/png" />
+      <pubDate>Thu, 31 Dec 2026 09:38:01 +0000</pubDate>
     </item>
     <item>
       <title>リビング階段ドア・間仕切り製品、値上げのご案内</title>
@@ -190,27 +211,6 @@
       <guid isPermaLink="true">https://media.zenet-web.co.jp/entry/2026/12/29/000000</guid>
       <enclosure url="https://cdn.image.st-hatena.com/image/scale/8ca4a186840faa08fdb473e3b1381f72015464ab/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fm%2Fmedia-zenet%2F20261224%2F20261224172951.png" length="0" type="image/png" />
       <pubDate>Mon, 28 Dec 2026 15:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>InformaticaのAI「CLAIRE」で何ができる？ 日本での利用に備えて、フレクトで検証したいことを整理してみた</title>
-      <link>https://cloud.flect.co.jp/entry/2026/12/28/230137</link>
-      <guid isPermaLink="true">https://cloud.flect.co.jp/entry/2026/12/28/230137</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/7bd4c2bc411ea02a8ad27b183e89acd77a0a0ab3/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fj%2Fjun-ooka-flect%2F20261227%2F20261227182748.png" length="0" type="image/png" />
-      <pubDate>Mon, 28 Dec 2026 14:01:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>【2026年総集編】不動産投資講座Lover’sの1年を振り返り｜リアル講義・旅行・合宿・内覧会</title>
-      <link>https://lovers-official.hatenablog.com/entry/2026/12/28/184448</link>
-      <guid isPermaLink="true">https://lovers-official.hatenablog.com/entry/2026/12/28/184448</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/a79932434309446a6051b7cd50bf0b1a1eb947a8/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fm%2Fmomokan_lovers%2F20261228%2F20261228184212.png" length="0" type="image/png" />
-      <pubDate>Mon, 28 Dec 2026 09:44:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>「AWS re:Invent」の熱量を組織の視座へ──AI時代を全員で問い直す社内共有の設計</title>
-      <link>https://np-techblog.hatenablog.com/entry/2026/12/28/reinvent2026</link>
-      <guid isPermaLink="true">https://np-techblog.hatenablog.com/entry/2026/12/28/reinvent2026</guid>
-      <enclosure url="https://cdn.image.st-hatena.com/image/scale/14da423c01ce6c017e9e41ef6f0757f94fc59245/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftyamada72%2F20261228%2F20261228170056.png" length="0" type="image/png" />
-      <pubDate>Mon, 28 Dec 2026 09:37:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
